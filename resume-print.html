@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ashmit Paul - Resume</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 8.5in;
+            margin: 0 auto;
+            padding: 0.5in;
+            background: white;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 1.5rem;
+            padding-bottom: 1rem;
+            border-bottom: 3px solid #2563eb;
+        }
+
+        .name {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0.5rem;
+        }
+
+        .title {
+            font-size: 1.25rem;
+            color: #2563eb;
+            font-weight: 600;
+            margin-bottom: 0.75rem;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: center;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            font-size: 0.9rem;
+            color: #64748b;
+        }
+
+        .contact-info a {
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .section {
+            margin-bottom: 1.5rem;
+        }
+
+        .section-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 0.75rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid #e2e8f0;
+        }
+
+        .content-block {
+            margin-bottom: 1.25rem;
+        }
+
+        .content-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 0.5rem;
+        }
+
+        .content-title {
+            font-size: 1.1rem;
+            font-weight: 600;
+            color: #1e293b;
+        }
+
+        .content-subtitle {
+            font-size: 1rem;
+            color: #64748b;
+            font-weight: 500;
+        }
+
+        .content-meta {
+            font-size: 0.9rem;
+            color: #2563eb;
+            font-weight: 500;
+        }
+
+        .content-description {
+            color: #475569;
+            margin-top: 0.5rem;
+            line-height: 1.7;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 1rem;
+        }
+
+        .skill-category {
+            margin-bottom: 0.75rem;
+        }
+
+        .skill-category-title {
+            font-weight: 600;
+            color: #1e293b;
+            margin-bottom: 0.25rem;
+        }
+
+        .skill-items {
+            color: #64748b;
+            font-size: 0.9rem;
+        }
+
+        ul {
+            margin-left: 1.5rem;
+            margin-top: 0.5rem;
+        }
+
+        li {
+            margin-bottom: 0.35rem;
+            color: #475569;
+        }
+
+        .tech-stack {
+            display: inline;
+            color: #2563eb;
+            font-weight: 500;
+            font-size: 0.9rem;
+        }
+
+        .summary {
+            background-color: #f8fafc;
+            padding: 1rem;
+            border-radius: 6px;
+            border-left: 4px solid #2563eb;
+            color: #475569;
+            line-height: 1.8;
+        }
+
+        @media print {
+            body {
+                padding: 0.25in;
+            }
+            .section {
+                page-break-inside: avoid;
+            }
+            a {
+                color: #2563eb !important;
+                text-decoration: none;
+            }
+        }
+
+        @media screen {
+            body {
+                box-shadow: 0 0 10px rgba(0,0,0,0.1);
+                margin-top: 2rem;
+                margin-bottom: 2rem;
+            }
+            .print-button {
+                position: fixed;
+                top: 1rem;
+                right: 1rem;
+                padding: 0.75rem 1.5rem;
+                background-color: #2563eb;
+                color: white;
+                border: none;
+                border-radius: 6px;
+                cursor: pointer;
+                font-weight: 600;
+                box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            }
+            .print-button:hover {
+                background-color: #1d4ed8;
+            }
+        }
+
+        @media print {
+            .print-button {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <button class="print-button" onclick="window.print()">Print / Save as PDF</button>
+
+    <div class="header">
+        <h1 class="name">ASHMIT PAUL</h1>
+        <p class="title">AI Engineering Intern | LLM Enthusiast</p>
+        <div class="contact-info">
+            <span>📧 Paulashmit2003@gmail.com</span>
+            <span>📍 Delhi, India</span>
+            <span><a href="https://github.com/ashmit-tech">github.com/ashmit-tech</a></span>
+            <span><a href="https://www.linkedin.com/in/ashmit-paul-6081a521b">LinkedIn Profile</a></span>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Professional Summary</h2>
+        <div class="summary">
+            Recent B.Tech AI/ML graduate from ITS Engineering College with a strong passion for Large Language Models and their real-world applications. Experienced in building RAG-based systems and exploring modern AI frameworks like LangChain and FastAPI. Eager to contribute to innovative AI engineering teams and grow expertise in developing intelligent, scalable solutions. Actively seeking internship opportunities to apply AI/ML knowledge in production environments.
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="content-block">
+            <div class="content-header">
+                <div>
+                    <div class="content-title">Bachelor of Technology in AI/ML</div>
+                    <div class="content-subtitle">ITS Engineering College, Delhi, India</div>
+                </div>
+                <div class="content-meta">2021 - 2025</div>
+            </div>
+            <div class="content-description">
+                <strong>CGPA:</strong> 7.2/10<br>
+                <strong>Relevant Coursework:</strong> Machine Learning, Natural Language Processing, Deep Learning, Data Structures & Algorithms
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+            <div class="skill-category">
+                <div class="skill-category-title">Programming Languages</div>
+                <div class="skill-items">Python, JavaScript</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">AI/ML Frameworks</div>
+                <div class="skill-items">LangChain, FastAPI, RAG, Vector Databases</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Web Technologies</div>
+                <div class="skill-items">HTML, CSS, React (Learning)</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Databases</div>
+                <div class="skill-items">Supabase, Pinecone (Vector DB)</div>
+            </div>
+            <div class="skill-category">
+                <div class="skill-category-title">Development Tools</div>
+                <div class="skill-items">Git & GitHub, VS Code, Jupyter Notebook, n8n, Linux</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Projects</h2>
+        <div class="content-block">
+            <div class="content-header">
+                <div>
+                    <div class="content-title">RAG Bot for Research Papers</div>
+                    <div class="content-subtitle">Major Academic Project</div>
+                </div>
+                <div class="content-meta">2024</div>
+            </div>
+            <div class="content-description">
+                Developed a Retrieval Augmented Generation system enabling users to upload research paper PDFs and receive accurate, context-aware answers to questions about the content.
+            </div>
+            <ul>
+                <li>Implemented PDF document processing and text embedding pipeline</li>
+                <li>Integrated Pinecone vector database for efficient semantic search</li>
+                <li>Built natural language Q&A interface using DeepSeek API</li>
+                <li>Achieved accurate information retrieval from academic documents</li>
+            </ul>
+            <div class="tech-stack">Tech Stack: Python, DeepSeek API, Pinecone, RAG</div>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Areas of Interest</h2>
+        <div class="content-description">
+            <ul>
+                <li><strong>Large Language Models (LLMs)</strong> - Building diverse applications with innovative structures and presentations</li>
+                <li><strong>Retrieval Augmented Generation</strong> - Enhancing LLM capabilities with external knowledge</li>
+                <li><strong>AI Application Development</strong> - Creating practical, user-facing AI solutions</li>
+                <li><strong>Modern AI Frameworks</strong> - Exploring LangChain, FastAPI, and emerging tools</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="section">
+        <h2 class="section-title">Career Objective</h2>
+        <div class="content-description">
+            Seeking an AI Engineering internship position where I can apply my knowledge of Large Language Models and RAG systems to build impactful solutions. Particularly interested in roles involving LLM application development, prompt engineering, and AI system integration. Eager to learn from experienced engineers and contribute to innovative AI projects.
+        </div>
+    </div>
+
+</body>
+</html>
